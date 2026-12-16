@@ -1,0 +1,68 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix geolod: <http://w3id.org/geo-lod/> .
+@prefix dgl: <http://w3id.org/geo-lod/dingle/> .
+
+dgl:shapes a owl:Ontology ;
+  sh:declare [ sh:prefix "crm" ; sh:namespace "http://www.cidoc-crm.org/cidoc-crm/"^^xsd:anyURI ] ,
+             [ sh:prefix "dct" ; sh:namespace "http://purl.org/dc/terms/"^^xsd:anyURI ] ,
+             [ sh:prefix "dgl" ; sh:namespace "http://w3id.org/geo-lod/dingle/"^^xsd:anyURI ] .
+
+dgl:ProxyAssertionShape a sh:NodeShape ; sh:targetClass geolod:ProxyAssertion ;
+  sh:property [ sh:path crm:P140_assigned_attribute_to ; sh:minCount 1 ; sh:maxCount 1 ; sh:class crm:E53_Place ] ;
+  sh:property [ sh:path crm:P141_assigned ; sh:minCount 1 ; sh:class dcat:Dataset ] ;
+  sh:property [ sh:path crm:P177_assigned_property_of_type ; sh:minCount 1 ; sh:class crm:E55_Type ] ;
+  sh:property [ sh:path geolod:distanceKm ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+  sh:property [ sh:path geolod:confidence ; sh:minCount 1 ; sh:in ( "low" "medium" "high" ) ] ;
+  sh:property [ sh:path rdfs:comment ; sh:minCount 1 ]
+  .
+
+dgl:LocalProxyShape a sh:NodeShape ; sh:targetClass geolod:ProxyAssertion ; sh:severity sh:Warning ;
+  sh:sparql [ a sh:SPARQLConstraint ; sh:prefixes dgl:shapes ;
+    sh:message "Local proxy assertion, but the site place is not asserted to fall within the hub place." ;
+    sh:select """SELECT $this WHERE {
+      $this crm:P177_assigned_property_of_type <http://w3id.org/geo-lod/dingle/type/local-proxy-for> ; crm:P141_assigned ?ds .
+      ?ds dct:spatial ?pl .
+      FILTER NOT EXISTS { ?pl crm:P89_falls_within ?hub } }""" ] .
+
+dgl:RegionalProxyShape a sh:NodeShape ; sh:targetClass geolod:ProxyAssertion ;
+  sh:sparql [ a sh:SPARQLConstraint ; sh:prefixes dgl:shapes ;
+    sh:message "Regional proxy assertion, but the site place is asserted to fall within the hub place." ;
+    sh:select """SELECT $this WHERE {
+      $this crm:P177_assigned_property_of_type <http://w3id.org/geo-lod/dingle/type/regional-proxy-for> ; crm:P141_assigned ?ds .
+      ?ds dct:spatial ?pl . ?pl crm:P89_falls_within ?hub }""" ] .
+
+dgl:DatingAssignmentShape a sh:NodeShape ; sh:targetClass geolod:DatingAssignment ;
+  sh:property [ sh:path crm:P140_assigned_attribute_to ; sh:minCount 1 ] ;
+  sh:property [ sh:path crm:P141_assigned ; sh:minCount 1 ; sh:class crm:E52_Time-Span ] ;
+  sh:property [ sh:path crm:P33_used_specific_technique ; sh:minCount 1 ; sh:class geolod:AgeModel ] ;
+  sh:property [ sh:path geolod:ageBP ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+  sh:property [ sh:path geolod:ageUncertainty ; sh:minCount 1 ; sh:severity sh:Warning ;
+                sh:message "No age uncertainty given (the source provides point ages only)." ] .
+
+dgl:DatasetShape a sh:NodeShape ; sh:targetClass dcat:Dataset ;
+  sh:property [ sh:path dct:title ; sh:minCount 1 ] ;
+  sh:property [ sh:path dct:identifier ; sh:minCount 1 ] ;
+  sh:property [ sh:path dct:spatial ; sh:minCount 1 ] ;
+  sh:property [ sh:path dct:license ; sh:minCount 1 ; sh:severity sh:Warning ;
+                sh:message "No licence recorded for this dataset." ] .
+
+dgl:PlaceShape a sh:NodeShape ; sh:targetClass crm:E53_Place ;
+  sh:property [ sh:path geo:hasGeometry ; sh:minCount 1 ; sh:severity sh:Warning ;
+                sh:message "Place without geometry (hub polygon missing?)." ] .
+
+dgl:RadiocarbonDateShape a sh:NodeShape ; sh:targetClass geolod:RadiocarbonDate ;
+  sh:property [ sh:path crm:P140_assigned_attribute_to ; sh:minCount 1 ] ;
+  sh:property [ sh:path dct:identifier ; sh:minCount 1 ] ;
+  sh:property [ sh:path geolod:ageBP14C ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+  sh:property [ sh:path geolod:ageError ; sh:minCount 1 ; sh:datatype xsd:decimal ] .
+
+dgl:WindowCoverageShape a sh:NodeShape ; sh:targetClass geolod:WindowCoverage ;
+  sh:property [ sh:path geolod:samplesInWindow ; sh:minCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+  sh:property [ sh:path crm:P67_refers_to ; sh:minCount 2 ] .

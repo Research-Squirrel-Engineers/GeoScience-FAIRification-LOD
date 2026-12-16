@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1750" height="1000" viewBox="0 0 1750 1000" font-family="Fira Sans, sans-serif">
+<defs><marker id="ah" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#000"/></marker></defs>
+<rect width="1750" height="1000" fill="#f6f6f3"/>
+<ellipse cx="190" cy="80" rx="150" ry="52" fill="#e2e8f0" stroke="#000" stroke-width="1.8"/>
+<rect x="137.0" y="45.8" width="106.0" height="20" rx="10.0" fill="#9a3412" stroke="#000" stroke-width="1"/>
+<text x="190.0" y="60.3" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle">E52 Time-Span</text>
+<text x="190.0" y="90.0" font-size="19" font-weight="600" fill="#000" text-anchor="middle">Ogham window AD 400–700</text>
+<text x="190.0" y="112.0" font-size="14" font-weight="400" fill="#55544f" text-anchor="middle">working assumption, coarse</text>
+<rect x="40" y="203" width="300" height="104" rx="16" fill="#166534" stroke="#000" stroke-width="1.8"/>
+<rect x="108.0" y="220.8" width="164.0" height="20" rx="10.0" fill="#9a3412" stroke="#000" stroke-width="1"/>
+<text x="190.0" y="235.3" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle">E22 Human-Made Object</text>
+<text x="190.0" y="265.0" font-size="19" font-weight="600" fill="#fff" text-anchor="middle">Ogham stones</text>
+<text x="190.0" y="287.0" font-size="14" font-weight="400" fill="#e5e7eb" text-anchor="middle">256 inside the hub · Q2016147</text>
+<ellipse cx="190" cy="430" rx="150" ry="52" fill="#e2e8f0" stroke="#000" stroke-width="1.8"/>
+<rect x="153.0" y="395.8" width="74.0" height="20" rx="10.0" fill="#9a3412" stroke="#000" stroke-width="1"/>
+<text x="190.0" y="410.3" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle">E53 Place</text>
+<text x="190.0" y="440.0" font-size="19" font-weight="600" fill="#000" text-anchor="middle">Stone locations</text>
+<text x="190.0" y="462.0" font-size="14" font-weight="400" fill="#55544f" text-anchor="middle">257 coordinates, one stone has two</text>
+<ellipse cx="190" cy="605" rx="150" ry="56" fill="#e2e8f0" stroke="#000" stroke-width="1.8"/>
+<rect x="153.0" y="568.3" width="74.0" height="20" rx="10.0" fill="#9a3412" stroke="#000" stroke-width="1"/>
+<text x="190.0" y="582.8" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle">E53 Place</text>
+<text x="190.0" y="615.0" font-size="19" font-weight="600" fill="#000" text-anchor="middle">Corkaguiny barony</text>
+<text x="190.0" y="637.0" font-size="14" font-weight="400" fill="#55544f" text-anchor="middle">Wikidata Q59419929 · OSM 5304974</text>
+<ellipse cx="700" cy="499.0" rx="120" ry="56" fill="#e2e8f0" stroke="#000" stroke-width="1.8"/>
+<rect x="615.5" y="462.3" width="169.0" height="20" rx="10.0" fill="#9a3412" stroke="#000" stroke-width="1"/>
+<text x="700.0" y="476.8" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle">E13 Attribute Assignment</text>
+<text x="700.0" y="509.0" font-size="19" font-weight="600" fill="#000" text-anchor="middle">Proxy assertion</text>
+<text x="700.0" y="531.0" font-size="14" font-weight="400" fill="#55544f" text-anchor="middle">source · distance · confidence</text>
+<line x1="190.0" y1="203.0" x2="190.0" y2="132.0" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="190.0" y1="307.0" x2="190.0" y2="378.0" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="190.0" y1="482.0" x2="190.0" y2="549.0" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="590.4" y1="521.8" x2="321.1" y2="577.8" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="960" y="18" width="750" height="278" rx="12" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="978.0" y="50.0" font-size="21" font-weight="600" fill="#1f1f1d" text-anchor="start">Kilmore, KLM 1 (Kilmore Townland)</text>
+<text x="978.0" y="76.0" font-size="14" font-weight="400" fill="#55544f" text-anchor="start">Neotoma site 36418 · pollen 65226 · charcoal 65225 · LOI 65223 · macrofossils 65224 · 14C 65222</text>
+<rect x="978.0" y="92.0" width="213.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="1084.5" y="109.0" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P177 assigned property of type</text>
+<line x1="1191.0" y1="104" x2="1217.0" y2="104" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="1217.0" y="93.0" width="118.0" height="22" rx="11.0" fill="#4c1d95" stroke="#000" stroke-width="1"/>
+<text x="1276.0" y="109.2" font-size="15" font-weight="500" fill="#ffffff" text-anchor="middle">local proxy for</text>
+<text x="1349.0" y="109.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">inside hub · 10.2 km · medium</text>
+<text x="978.0" y="146.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">In window</text>
+<text x="1106.0" y="146.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">6–7 pollen samples (one per 35–40 years), depending on the chronology.</text>
+<text x="978.0" y="175.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">14C controls</text>
+<text x="1106.0" y="175.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">6 peat dates; at window depth only 116 cm: 1370 ± 45 14C BP = AD 598–773.</text>
+<text x="978.0" y="204.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">Says</text>
+<text x="1106.0" y="204.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">Local vegetation, fire and organic content during the window.</text>
+<text x="978.0" y="233.0" font-size="16" font-weight="600" fill="#9a3412" text-anchor="start">Does not say</text>
+<text x="1106.0" y="233.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">Climate alone: land use mixes in. Sample ages: points without uncertainty, one</text>
+<text x="1106.0" y="254.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">14C date. At 112 cm Chron2 (1259 BP) is inside, Chron1 (1241 BP) outside; the 14C</text>
+<text x="1106.0" y="275.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">date straddles the edge.</text>
+<line x1="740.1" y1="446.2" x2="960.0" y2="157.0" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="960" y="310" width="750" height="207" rx="12" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="978.0" y="342.0" font-size="21" font-weight="600" fill="#1f1f1d" text-anchor="start">BALLIN, Ballinloghig Lake</text>
+<text x="978.0" y="368.0" font-size="14" font-weight="400" fill="#55544f" text-anchor="start">Neotoma site 223 · pollen 225 · PANGAEA 10.1594/PANGAEA.738988</text>
+<rect x="978.0" y="384.0" width="213.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="1084.5" y="401.0" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P177 assigned property of type</text>
+<line x1="1191.0" y1="396" x2="1217.0" y2="396" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="1217.0" y="385.0" width="118.0" height="22" rx="11.0" fill="#4c1d95" stroke="#000" stroke-width="1"/>
+<text x="1276.0" y="401.2" font-size="15" font-weight="500" fill="#ffffff" text-anchor="middle">local proxy for</text>
+<text x="1349.0" y="401.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">inside hub · 7.1 km · low</text>
+<text x="978.0" y="438.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">In window</text>
+<text x="1106.0" y="438.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">0–1 samples, depending on the age model.</text>
+<text x="978.0" y="467.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">Says</text>
+<text x="1106.0" y="467.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">Long-term local vegetation history.</text>
+<text x="978.0" y="496.0" font-size="16" font-weight="600" fill="#9a3412" text-anchor="start">Does not say</text>
+<text x="1106.0" y="496.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">Anything about AD 400–700: no 14C date is younger than 4.1 ka BP.</text>
+<line x1="798.1" y1="466.7" x2="960.0" y2="413.5" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="960" y="531" width="750" height="207" rx="12" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="978.0" y="563.0" font-size="21" font-weight="600" fill="#1f1f1d" text-anchor="start">Crag Cave, stalagmite CC3</text>
+<text x="978.0" y="589.0" font-size="14" font-weight="400" fill="#55544f" text-anchor="start">SISAL v3 site 98 · entity 196 · DOI 10.5287/ora-2nanwp4rk</text>
+<rect x="978.0" y="605.0" width="213.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="1084.5" y="622.0" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P177 assigned property of type</text>
+<line x1="1191.0" y1="617" x2="1217.0" y2="617" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="1217.0" y="606.0" width="142.0" height="22" rx="11.0" fill="#4c1d95" stroke="#000" stroke-width="1"/>
+<text x="1288.0" y="622.2" font-size="15" font-weight="500" fill="#ffffff" text-anchor="middle">regional proxy for</text>
+<text x="1373.0" y="622.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">outside hub · 57.4 km · low</text>
+<text x="978.0" y="659.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">In window</text>
+<text x="1106.0" y="659.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">3–7 δ18O/δ13C samples, depending on the age model.</text>
+<text x="978.0" y="688.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">Says</text>
+<text x="1106.0" y="688.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">Regional hydroclimate signal (δ18O).</text>
+<text x="978.0" y="717.0" font-size="16" font-weight="600" fill="#9a3412" text-anchor="start">Does not say</text>
+<text x="1106.0" y="717.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">Conditions on Dingle: the cave is outside the hub.</text>
+<line x1="780.1" y1="540.7" x2="960.0" y2="634.5" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="960" y="752" width="750" height="228" rx="12" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="978.0" y="784.0" font-size="21" font-weight="600" fill="#1f1f1d" text-anchor="start">Ballygisheen Bog, tephra layers</text>
+<text x="978.0" y="810.0" font-size="14" font-weight="400" fill="#55544f" text-anchor="start">Tephrabase site 1292 · Co. Kerry · layers BGB-14-15 and BGB-83-84</text>
+<rect x="978.0" y="826.0" width="213.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="1084.5" y="843.0" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P177 assigned property of type</text>
+<line x1="1191.0" y1="838" x2="1217.0" y2="838" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="1217.0" y="827.0" width="185.0" height="22" rx="11.0" fill="#4c1d95" stroke="#000" stroke-width="1"/>
+<text x="1309.5" y="843.2" font-size="15" font-weight="500" fill="#ffffff" text-anchor="middle">regional time anchor for</text>
+<text x="1416.0" y="843.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">outside hub · 32.4 km · medium</text>
+<text x="978.0" y="880.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">In window</text>
+<text x="1106.0" y="880.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">None: the layers are Hekla AD 1104 and AD 1947.</text>
+<text x="978.0" y="909.0" font-size="16" font-weight="600" fill="#1f1f1d" text-anchor="start">Says</text>
+<text x="1106.0" y="909.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">Dated anchors for Kerry records of the last millennium; could test the KLM 1</text>
+<text x="1106.0" y="930.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">chronologies (not yet done).</text>
+<text x="978.0" y="959.0" font-size="16" font-weight="600" fill="#9a3412" text-anchor="start">Does not say</text>
+<text x="1106.0" y="959.0" font-size="16" font-weight="400" fill="#1f1f1d" text-anchor="start">Anything about AD 400–700.</text>
+<line x1="737.7" y1="552.2" x2="960.0" y2="866.0" stroke="#000" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="125.5" y="155.5" width="129.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="190.0" y="172.5" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P4 has time-span</text>
+<rect x="70.0" y="330.5" width="240.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="190.0" y="347.5" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P53 has former or current location</text>
+<rect x="132.5" y="503.5" width="115.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="190.0" y="520.5" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P89 falls within</text>
+<rect x="362.7" y="537.8" width="186.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="455.7" y="554.8" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P140 assigned attribute to</text>
+<rect x="797.1" y="289.6" width="106.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="850.1" y="306.6" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P141 assigned</text>
+<rect x="826.0" y="428.1" width="106.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="879.0" y="445.1" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P141 assigned</text>
+<rect x="817.0" y="575.6" width="106.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="870.0" y="592.6" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P141 assigned</text>
+<rect x="795.8" y="697.1" width="106.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="848.8" y="714.1" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P141 assigned</text>
+<ellipse cx="78" cy="740" rx="30" ry="14" fill="#e2e8f0" stroke="#000" stroke-width="1.5"/>
+<text x="124.0" y="745.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">instance</text>
+<rect x="48" y="770" width="60" height="28" rx="8" fill="#166534" stroke="#000" stroke-width="1.5"/>
+<text x="124.0" y="790.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">real-world object</text>
+<rect x="48.0" y="816.0" width="74.0" height="22" rx="11.0" fill="#9a3412" stroke="#000" stroke-width="1"/>
+<text x="85.0" y="831.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle">E53 Place</text>
+<text x="154.0" y="833.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">CIDOC class</text>
+<rect x="48.0" y="852.0" width="106.0" height="22" rx="11.0" fill="#4c1d95" stroke="#000" stroke-width="1"/>
+<text x="101.0" y="867.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle">local proxy for</text>
+<text x="174.0" y="869.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">term (value of P177)</text>
+<rect x="46.5" y="888.0" width="115.0" height="24" rx="6" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+<text x="104.0" y="905.0" font-size="14" font-weight="500" fill="#000" text-anchor="middle">P89 falls within</text>
+<text x="180.0" y="905.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">CIDOC property</text>
+<text x="48.0" y="940.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">km: distance from Dingle town</text>
+<text x="48.0" y="962.0" font-size="15" font-weight="400" fill="#55544f" text-anchor="start">low / medium: confidence of the assertion</text>
+</svg>

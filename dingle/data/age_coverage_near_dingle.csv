@@ -1,0 +1,6 @@
+entity_id,age_model,n_ages,age_min_BP,age_max_BP
+196,lin_interp_age,145,-47.0,10165.59974
+196,bchron_age,145,-44.0,10122.0
+196,bacon_age,145,-46.96375,10076.75163
+196,oxcal_age,145,-47.5,10116.25
+196,copra_age,145,-47.0,10147.71672

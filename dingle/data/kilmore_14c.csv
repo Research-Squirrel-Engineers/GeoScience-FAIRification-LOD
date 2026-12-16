@@ -1,0 +1,10 @@
+labnumber,depth,thickness,agetype,delta13c,delta15n,geochronage,geochronerrorolder,geochronerroryounger,geochronid,geochronmaterialdated,geochronnotes,geochrontype,infinite,percentc,percentcollagen,percentn,radiocarbonmethod,reservoir
+GrN-20629,71,1,Radiocarbon years BP,,,980,30,30,56920,peat bulk,,Carbon-14,False,,,,,
+GrN-20630,39,1,Radiocarbon years BP,,,460,30,30,56919,peat bulk,,Carbon-14,False,,,,,
+GrN-20627,168,1,Radiocarbon years BP,,,2470,70,70,56922,peat bulk,,Carbon-14,False,,,,,
+,53,1,,,,,,,,,,,,,,,,
+,4,1,,,,,,,,,,,,,,,,
+,20,1,,,,,,,,,,,,,,,,
+GrN-20628,116,1,Radiocarbon years BP,,,1370,45,45,56921,peat bulk,,Carbon-14,False,,,,,
+GrN-20625,208,1,Radiocarbon years BP,,,3300,40,40,56923,peat bulk,,Carbon-14,False,,,,,
+GrN-20626,197,1,Radiocarbon years BP,,,3030,60,60,56924,peat bulk,,Carbon-14,False,,,,,

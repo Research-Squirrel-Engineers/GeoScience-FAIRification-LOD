@@ -1,0 +1,5 @@
+__pycache__/
+# IntCal20 curve, downloaded on first calibration run
+data/intcal20.14c
+# raw API responses kept only as intermediates
+data/*.json

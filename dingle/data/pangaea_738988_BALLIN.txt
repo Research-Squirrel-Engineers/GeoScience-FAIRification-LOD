@@ -1,0 +1,156 @@
+/* DATA DESCRIPTION:
+Citation:	Whitlock, Cathy L (2010): Pollen profile BALLIN, Ballinloghig Lake, Ireland [dataset]. European Pollen Database (EPD), PANGAEA, https://doi.org/10.1594/PANGAEA.738988
+Related to:	Barnosky, C W (1988): A late-glacial and post-glacial pollen record from the Dingle Peninsula, County Kerry. Proceedings of the Royal Irish Academy, 88B, 23-37
+Coverage:	LATITUDE: 52.200000 * LONGITUDE: -10.308333
+	MINIMUM DEPTH, sediment/rock: 1.00 m * MAXIMUM DEPTH, sediment/rock: 6.40 m
+Event(s):	BALLIN * LATITUDE: 52.200000 * LONGITUDE: -10.308333 * ELEVATION: 84.0 m * LOCATION: Ballinloghig Lake, Ireland * METHOD/DEVICE: Square-rod piston corer (SRPC) * COMMENT: 5.5 km NNW of Dingle town. Area: 2 ha. Lake with marginal fen. Physiography: Southern slope of Slieve Mish mountains. Surrounding vegetation: Blanket bog, heath, pasture and woodland.
+Comment:	The EPD (http://www.europeanpollendatabase.net) accepted species name is given in the parameter comment. This dataset was archived on 2010-05-11 from the EPD database.
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Alnus [#] (Aln) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Alnus
+	Armeria [#] (Arm) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Armeria-type
+	Artemisia [#] (Art) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Artemisia
+	Betula [#] (Bet) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Betula
+	Botrychium [#] (Bot) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Botrychium
+	Calluna vulgaris [#] (Cal.v) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Calluna vulgaris
+	Campanula [#] (Cam) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Campanula-type
+	Caryophyllaceae [#] (Cphae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Caryophyllaceae
+	Chenopodiaceae [#] (Cheae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Chenopodiaceae/Amaranthaceae
+	Cirsium [#] (Cir) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Cirsium-type
+	Asteroideae [#] (Asteroideae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Compositae subfam. Asteroideae
+	Cichorioideae [#] (Cicoid) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Compositae subfam. Cichorioideae
+	Corylus [#] (Cor) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Corylus
+	Cruciferae [#] (Cru) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Cruciferae
+	Cyperaceae [#] (Cypae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Cyperaceae
+	Dryas-type [#] (Dry-T) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Dryas-type
+	Dryopteris-type [#] (Drp-T) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Dryopteris-type
+	Empetrum [#] (Emp) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Empetrum nigrum
+	Epilobium-type [#] (Epl-T) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Onagraceae
+	Equisetum [#] (Equ) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Equisetum
+	Ericales [#] (Erl) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Ericaceae-type
+	Filipendula [#] (Flp) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Filipendula
+	Fraxinus [#] (Frx) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Fraxinus
+	Galium [#] (Gal) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Rubiaceae
+	Glaucium [#] (Gla) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Glaucium flavum-type
+	Gramineae [#] (Graae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Gramineae
+	Hedera [#] (Hed) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Hedera
+	Helianthemum [#] (Hel) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Helianthemum
+	Hippophae [#] (Hpp) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Hippophae rhamnoides
+	Huperzia selago [#] (Hup.s) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Huperzia selago
+	Hypericum [#] (Hyp) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Hypericum
+	Ilex [#] (Ile) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Ilex
+	Indeterminable: broken [#] (Ind.brok) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Indeterminable: broken
+	Indeterminable: concealed [#] (Ind.conc) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Indeterminable: concealed
+	Indeterminable: crumpled [#] (Ind.crum) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Indeterminable: crumpled
+	Indeterminable: deteriorated [#] (Ind.dete) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Indeterminable: deteriorated
+	Indeterminable: unknown [#] (Ind.unkn) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Indeterminable: unknown
+	Isoetes [#] (Iso) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Isoetes
+	Juniperus [#] (Jun) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Juniperus-type
+	Labiatae [#] (Lab) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Labiatae
+	Leguminosae [#] (Leg) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Leguminosae
+	Linum [#] (Lin) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Linum
+	Malvaceae [#] (Malvae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Malvaceae
+	Myrica [#] (Myr) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Myrica
+	Myriophyllum [#] (Myo) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Myriophyllum
+	Nuphar [#] (Nup) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Nuphar
+	Nymphaea [#] (Nym) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Nymphaea
+	Osmunda regalis [#] (Osm.r) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Osmunda regalis
+	Pediastrum [#] (Pdi) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Pediastrum
+	Pinus [#] (Pin) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Pinus
+	Plantago lanceolata [#] (Pla.l) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Plantago lanceolata-type
+	Plantago maritima [#] (Pla.m) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Plantago maritima-type
+	Plantago media-type [#] (Pla.x-T) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Plantago major/P. media
+	Polygonum [#] (Pol) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Polygonum
+	Polypodium [#] (Ppd) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Polypodium
+	Populus [#] (Pop) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Populus
+	Potamogeton [#] (Pot) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Potamogeton-type
+	Potentilla [#] (Pti) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Potentilla-type
+	Pre-Quaternary spores [#] (P-Q.s) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Pre-Quaternary spore
+	Pteridium [#] (Ptd) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Pteridium aquilinum
+	Quercus [#] (Que) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Quercus
+	Ranunculaceae [#] (Ranae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Ranunculaceae
+	Rosaceae [#] (Rosae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Rosaceae
+	Rumex [#] (Rum) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Rumex/Oxyria
+	Salix [#] (Sal) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Salix
+	Saxifraga oppositifolia [#] (Sax.o) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Saxifraga oppositifolia-type
+	Saxifragaceae [#] (Saxae) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Saxifragaceae
+	Selaginella [#] (Sel) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Selaginella
+	Sphagnum [#] (Sph) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Sphagnum
+	Succisa [#] (Suc) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Succisa
+	Taxus [#] (Tax) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Taxus baccata
+	Thalictrum [#] (Tha) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Thalictrum
+	Tilia [#] (Til) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Tilia
+	Ulmus [#] (Ulm) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Ulmus
+	Umbelliferae [#] (Umb) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Umbelliferae
+	Urtica [#] (Urt) * PI: Whitlock, Cathy L (whitlock@oregon.uoregon.edu) * COMMENT: Urtica dioica-type
+License:	Creative Commons Attribution-NonCommercial 3.0 Unported (CC-BY-NC-3.0) (URI: https://creativecommons.org/licenses/by-nc/3.0/)
+Size:	5168 data points
+*/
+Depth sed [m]	Aln [#]	Arm [#]	Art [#]	Bet [#]	Bot [#]	Cal.v [#]	Cam [#]	Cphae [#]	Cheae [#]	Cir [#]	Asteroideae [#]	Cicoid [#]	Cor [#]	Cru [#]	Cypae [#]	Dry-T [#]	Drp-T [#]	Emp [#]	Epl-T [#]	Equ [#]	Erl [#]	Flp [#]	Frx [#]	Gal [#]	Gla [#]	Graae [#]	Hed [#]	Hel [#]	Hpp [#]	Hup.s [#]	Hyp [#]	Ile [#]	Ind.brok [#]	Ind.conc [#]	Ind.crum [#]	Ind.dete [#]	Ind.unkn [#]	Iso [#]	Jun [#]	Lab [#]	Leg [#]	Lin [#]	Malvae [#]	Myr [#]	Myo [#]	Nup [#]	Nym [#]	Osm.r [#]	Pdi [#]	Pin [#]	Pla.l [#]	Pla.m [#]	Pla.x-T [#]	Pol [#]	Ppd [#]	Pop [#]	Pot [#]	Pti [#]	P-Q.s [#]	Ptd [#]	Que [#]	Ranae [#]	Rosae [#]	Rum [#]	Sal [#]	Sax.o [#]	Saxae [#]	Sel [#]	Sph [#]	Suc [#]	Tax [#]	Tha [#]	Til [#]	Ulm [#]	Umb [#]	Urt [#]
+1.00	3	0	0	3	0	218	0	0	0	0	0	0	5	0	8	0	1	0	0	1	5	1	2	0	0	38	0	0	0	0	0	3	0	2	0	0	1	0	0	0	0	0	0	15	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	8	6	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0
+1.20	3	0	0	1	0	89	0	0	0	0	0	0	3	0	3	0	0	0	0	0	5	0	0	0	0	80	0	0	0	0	0	0	0	0	1	0	2	0	0	0	0	1	0	36	0	0	0	0	0	1	8	0	0	0	0	0	1	0	0	5	4	0	1	1	0	0	0	0	5	0	0	0	0	0	0	1
+1.40	1	0	0	7	0	67	0	0	0	0	0	0	3	0	26	0	1	0	0	0	8	0	0	0	0	75	0	0	0	0	0	0	0	1	0	0	2	0	0	0	0	0	0	45	0	0	0	0	0	0	11	0	0	0	0	0	0	0	0	10	5	0	4	4	1	0	0	0	19	0	0	0	0	0	0	0
+1.60	0	0	0	1	0	155	0	0	0	0	0	0	3	0	11	0	1	0	0	0	11	0	2	0	0	77	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	17	0	0	0	0	0	0	7	0	0	0	0	1	0	0	0	12	4	0	0	0	1	0	0	0	7	0	0	0	0	1	0	0
+1.80	1	0	0	10	0	33	0	0	0	0	0	0	4	0	8	0	1	0	0	0	7	3	1	0	0	171	2	0	0	0	0	0	0	3	1	3	0	0	0	0	0	0	0	59	0	0	0	0	0	0	9	0	0	0	0	1	0	0	0	9	5	0	1	5	0	0	0	0	104	0	0	0	1	0	0	1
+2.00	10	0	0	21	0	16	0	0	0	0	0	0	33	0	73	0	5	0	0	1	3	2	0	0	0	69	2	0	0	0	0	0	0	3	5	3	0	0	0	0	0	0	0	193	0	0	0	1	4	2	15	0	0	0	0	1	1	0	0	44	15	0	1	0	3	0	0	0	33	0	0	0	1	0	0	1
+2.20	14	0	0	16	0	77	0	0	1	0	0	1	13	0	100	0	8	0	0	0	15	2	0	0	0	80	2	0	0	0	0	0	2	1	2	1	0	0	0	0	0	0	0	4	0	0	0	3	0	0	7	0	0	0	1	2	1	0	0	55	20	0	0	1	2	0	0	0	59	0	0	0	0	0	0	0
+2.40	5	0	0	22	0	7	0	0	0	0	0	0	6	0	49	0	2	0	0	0	0	0	0	0	0	47	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	0	0	0	1	0	2	4	0	0	0	2	0	3	0	0	6	13	0	0	0	0	0	0	0	5	0	0	0	0	0	1	0
+2.60	23	0	0	55	2	60	0	0	1	0	0	0	40	1	50	0	19	0	0	1	0	1	4	0	0	126	3	0	0	0	0	0	1	0	6	1	0	0	0	0	0	0	0	7	0	0	0	1	0	4	9	0	0	0	6	1	0	0	0	15	57	0	1	0	2	0	0	0	25	0	0	0	0	2	0	0
+2.80	14	0	0	47	1	139	0	0	1	0	0	0	45	0	83	0	12	0	0	9	1	0	1	0	0	108	0	0	0	0	0	2	0	0	2	0	0	0	0	0	0	0	0	8	0	0	0	3	0	2	3	0	0	0	3	0	4	0	0	10	28	0	0	0	1	0	0	0	77	0	0	0	0	2	0	0
+2.90	19	0	0	81	0	84	0	0	0	0	0	0	60	0	79	0	4	0	0	0	0	1	1	0	0	46	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	5	0	0	0	1	0	13	1	0	0	0	4	0	11	0	0	0	22	0	0	0	4	0	0	0	3	0	1	1	0	4	0	0
+3.00	29	0	0	31	0	35	0	1	0	0	0	0	84	0	56	0	3	0	0	0	1	1	0	0	0	63	2	0	0	0	0	2	1	1	0	0	0	0	0	0	0	0	0	11	0	0	0	2	0	17	0	0	0	0	4	0	1	0	0	1	46	0	1	0	1	0	0	0	5	0	0	0	0	6	0	0
+3.10	48	0	0	24	3	31	0	0	0	0	0	0	24	1	29	0	6	0	0	1	6	0	0	0	0	37	3	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	3	0	21	0	0	0	0	4	0	31	0	0	0	37	0	0	0	2	0	0	0	4	0	0	0	0	4	0	2
+3.20	38	0	0	34	1	10	0	0	0	0	0	0	98	0	22	0	8	0	0	0	0	2	1	0	0	2	11	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	0	0	0	5	0	50	1	0	0	0	5	0	2	0	0	0	46	0	0	1	4	0	0	0	1	1	0	0	0	4	0	1
+3.30	34	0	0	45	0	21	0	4	0	0	0	0	10	0	50	0	1	0	0	10	19	0	0	0	0	2	0	0	0	0	2	0	3	1	0	2	0	0	0	0	0	0	0	0	0	0	0	1	0	9	2	0	0	0	2	0	6	1	0	0	44	0	0	0	0	0	0	0	1	0	1	0	0	4	0	0
+3.40	40	0	0	34	0	4	0	0	0	0	0	0	91	0	108	0	1	0	0	4	0	2	1	0	0	11	3	0	0	0	1	4	1	1	1	0	1	0	0	0	0	0	0	2	0	1	1	11	3	36	1	0	0	0	4	0	13	0	0	1	35	0	0	1	3	0	0	0	2	0	0	0	0	6	2	0
+3.50	53	0	0	64	0	6	0	0	0	0	0	0	51	0	18	0	0	0	0	11	1	1	1	0	0	2	6	0	0	0	0	5	1	0	1	1	0	1	0	0	0	0	0	1	0	1	0	4	6	50	1	0	0	0	11	1	9	0	0	0	52	1	0	0	1	0	1	0	0	0	0	0	0	2	0	1
+3.60	51	0	0	47	0	1	0	0	0	0	0	0	93	0	5	0	1	0	0	1	1	2	1	0	0	3	4	0	1	0	0	6	0	2	0	0	1	10	0	0	0	0	0	0	0	0	0	8	9	71	4	0	0	0	5	0	3	0	0	1	69	0	0	0	4	0	0	0	1	0	0	0	0	5	0	0
+3.70	45	0	0	63	0	0	0	0	0	0	0	0	93	0	7	0	1	0	0	6	0	0	1	0	0	3	4	0	0	0	0	2	0	0	0	0	0	13	0	0	0	0	0	0	0	1	1	4	0	44	2	0	0	0	17	0	1	0	0	1	60	0	0	0	4	0	0	0	4	0	0	0	0	7	0	0
+3.80	76	0	0	116	0	1	0	0	0	0	0	0	89	0	8	0	0	0	0	20	1	0	0	0	0	11	0	0	0	0	0	2	1	0	1	1	1	0	1	0	0	0	0	4	0	2	4	6	1	39	1	0	0	0	13	0	8	0	0	2	57	0	0	0	5	0	0	0	3	0	0	0	0	0	0	0
+3.90	37	0	0	52	0	0	0	0	0	0	0	0	42	0	2	0	0	0	0	5	0	0	0	0	0	5	3	0	0	0	0	3	1	0	0	0	0	0	0	0	0	0	0	8	3	2	1	2	0	90	1	0	0	0	2	0	0	0	0	2	47	0	0	0	4	0	0	0	1	0	1	0	0	9	0	0
+4.00	40	0	0	40	0	1	0	0	0	0	0	0	73	0	1	0	1	0	0	7	3	0	0	0	0	8	0	0	0	0	0	1	3	1	0	1	1	0	4	0	0	0	0	3	0	2	0	1	2	125	1	0	0	0	3	0	2	0	0	0	27	0	0	1	0	0	0	0	3	0	0	0	0	6	0	0
+4.10	32	0	0	43	0	12	0	0	0	0	0	0	128	0	9	0	1	0	0	10	1	0	1	0	0	32	2	0	0	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	9	1	2	15	148	4	0	0	0	9	0	8	0	0	5	81	0	0	0	5	0	0	0	0	0	0	0	0	24	1	0
+4.20	15	0	0	89	0	33	0	0	0	0	0	0	82	0	23	0	1	0	0	16	4	0	3	0	0	32	4	0	0	0	0	0	1	2	0	5	2	0	1	0	0	0	0	5	0	0	0	9	19	140	1	0	0	0	16	0	8	0	0	2	88	0	0	0	12	0	0	0	2	0	0	0	0	13	0	0
+4.30	5	0	0	88	0	2	0	0	0	0	0	0	217	0	10	0	0	0	0	0	0	0	1	0	0	9	1	0	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	3	0	0	0	2	4	52	0	0	0	0	11	0	21	0	0	4	68	0	0	0	9	0	0	0	0	0	0	0	0	7	0	1
+4.40	13	0	1	69	0	4	0	0	0	0	0	0	279	0	7	0	1	0	0	1	0	3	0	0	0	13	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	2	0	0	0	6	0	43	1	0	0	0	8	0	9	0	0	4	86	0	0	0	9	0	0	0	2	0	0	0	0	20	0	0
+4.50	1	0	1	51	0	1	0	0	0	0	0	0	212	0	9	0	0	0	0	2	0	0	0	0	0	5	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	1	0	27	3	39	0	0	0	0	8	0	32	0	0	1	46	0	0	0	6	0	0	0	0	0	0	0	0	13	1	0
+4.60	3	0	0	71	0	0	0	0	0	0	0	0	221	0	7	0	3	0	0	0	1	1	0	0	0	6	3	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	6	0	0	0	8	12	31	0	0	0	0	0	0	28	0	16	2	56	0	0	0	7	0	0	0	0	0	2	0	0	20	1	0
+4.75	4	0	0	68	0	2	0	0	0	0	0	0	295	0	14	0	3	0	0	3	0	2	0	0	0	3	5	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	7	0	1	0	20	0	27	0	0	0	0	8	0	41	0	0	1	60	0	0	1	16	0	0	0	0	0	6	0	0	19	0	0
+4.90	0	0	1	29	0	0	0	0	0	0	0	0	247	0	16	0	1	0	0	1	0	3	1	0	0	2	3	0	0	0	0	1	1	4	0	0	0	0	0	0	0	0	0	5	0	0	0	7	0	9	0	0	0	0	29	0	25	0	0	1	46	0	0	3	6	0	0	0	0	0	1	0	0	14	0	0
+5.00	0	0	0	20	0	0	0	0	0	0	0	0	191	0	2	0	4	0	0	0	0	2	0	0	0	12	0	0	0	0	0	0	0	5	0	1	0	4	0	0	0	0	0	1	0	0	0	6	0	14	0	0	0	0	13	0	6	0	0	0	51	0	1	2	6	0	0	0	1	0	1	0	0	9	0	0
+5.10	0	0	1	27	1	0	0	0	0	0	0	0	233	0	5	0	1	0	0	1	0	1	1	0	0	2	3	0	1	0	0	0	0	14	0	0	1	0	0	0	0	0	0	6	0	0	2	2	0	19	0	0	0	0	17	0	4	0	0	0	58	0	0	1	8	0	0	0	1	0	0	0	0	18	0	0
+5.20	1	0	0	32	0	0	0	0	0	0	0	0	211	0	4	0	2	0	0	0	0	2	0	0	0	1	1	0	0	0	0	0	0	9	0	0	0	4	0	0	0	0	0	1	0	0	3	0	0	18	0	0	0	0	6	0	3	0	0	1	12	0	0	0	6	0	0	0	0	0	0	0	0	15	0	0
+5.25	0	0	0	36	0	1	0	0	0	0	0	0	294	0	4	0	4	0	0	0	1	4	0	0	0	8	0	0	0	0	0	0	0	9	0	1	0	116	0	0	0	0	0	2	0	0	0	3	17	14	0	0	0	0	12	0	0	0	0	0	10	0	6	2	25	0	0	0	0	1	0	0	0	9	0	0
+5.30	0	0	3	99	0	0	0	0	0	0	0	1	5	3	19	0	94	2	0	3	4	2	0	1	0	140	0	0	0	0	0	0	0	8	1	0	0	18	4	0	1	0	0	1	0	0	0	0	75	0	0	1	0	0	6	0	1	2	0	0	0	0	0	44	40	0	0	0	0	0	0	0	0	0	0	0
+5.35	0	0	0	59	0	0	0	0	0	0	0	0	201	0	7	0	15	0	0	0	0	0	0	0	0	26	0	0	0	0	0	0	0	7	0	0	1	46	0	0	0	0	0	3	0	0	0	25	0	10	0	0	1	0	10	1	0	0	0	0	3	0	3	12	23	0	0	0	0	0	0	0	0	2	0	0
+5.40	0	0	1	49	0	0	0	0	0	0	0	0	198	0	4	0	0	1	0	0	2	2	0	0	0	9	0	0	0	0	0	0	0	3	2	0	0	28	0	0	0	0	0	8	0	0	0	3	75	31	0	1	0	0	75	0	0	0	0	1	7	0	0	11	4	0	0	0	0	0	1	0	0	11	0	0
+5.45	0	0	3	65	0	3	0	0	2	0	0	0	1	0	14	0	116	12	0	2	0	0	0	0	0	128	0	0	0	0	0	0	2	24	0	0	2	24	25	0	1	0	0	1	0	0	0	0	0	9	0	17	0	0	10	0	0	0	0	1	0	0	0	25	38	0	0	0	0	0	0	0	0	1	0	0
+5.47	0	0	2	37	0	2	0	1	1	0	0	11	2	2	49	0	2	20	0	0	2	7	0	0	0	129	0	0	0	0	0	0	0	0	2	0	1	7	50	0	1	0	0	0	0	0	0	1	25	8	0	14	0	0	31	0	2	0	0	0	0	2	1	54	31	0	0	0	1	0	0	1	0	0	1	0
+5.50	0	1	1	19	0	1	0	1	0	0	1	20	1	1	50	0	2	0	1	31	0	1	0	0	0	160	0	0	0	1	0	0	0	0	0	0	1	1	25	0	0	0	0	0	0	0	0	0	0	3	1	6	0	0	30	0	3	0	0	0	0	0	2	58	12	0	0	0	0	0	0	0	0	0	0	0
+5.52	0	9	12	9	0	0	0	1	1	0	8	11	0	4	78	0	0	114	2	0	0	1	0	0	0	227	0	0	0	4	0	0	0	0	4	0	1	0	17	1	0	0	0	0	1	0	0	0	75	6	0	2	0	1	72	1	2	0	0	0	0	3	1	38	2	0	0	0	0	0	0	1	0	0	0	0
+5.55	0	2	8	2	1	0	0	1	0	0	3	6	0	1	17	0	0	65	0	0	7	0	0	0	0	213	0	0	0	0	0	0	0	1	4	0	2	0	3	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	32	0	0	0	0	0	0	0	1	8	2	0	0	0	0	0	0	0	0	0	0	0
+5.57	0	5	5	6	0	0	3	2	0	0	6	0	0	3	37	0	25	121	1	0	0	0	0	0	0	284	0	0	0	5	0	0	1	1	11	0	0	0	3	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	81	0	0	0	0	0	0	4	0	8	4	0	0	0	0	0	0	1	0	0	2	0
+5.60	0	0	12	5	0	0	0	2	1	0	8	2	0	2	27	0	34	61	0	0	5	0	0	0	0	215	0	0	0	0	0	0	0	29	2	1	3	0	2	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	71	9	0	0	0	1	0	2	2	4	1	1	0	0	1	0	0	0	0	0	1	0
+5.62	0	5	4	6	0	0	2	1	3	0	22	0	0	4	23	0	20	94	2	0	0	0	0	0	0	233	0	0	0	10	0	0	0	0	0	3	2	0	2	0	0	0	0	0	0	0	0	0	0	3	0	3	0	0	69	0	1	0	0	0	1	1	1	5	3	0	1	0	0	4	0	0	0	0	0	0
+5.65	0	3	11	3	0	0	0	0	1	0	8	4	0	4	25	0	16	94	3	0	5	0	0	0	1	209	0	0	0	0	0	0	1	0	2	0	1	0	3	0	0	0	0	0	0	0	0	0	1	4	0	0	0	0	45	5	0	0	0	0	0	3	0	6	0	0	0	0	0	0	0	2	0	0	0	0
+5.67	0	5	1	4	0	0	4	1	4	0	5	0	0	3	64	3	35	73	3	0	3	0	0	0	0	231	0	0	0	4	0	0	0	0	4	2	2	0	6	0	0	0	0	1	0	0	0	0	0	4	0	0	0	0	67	0	0	0	0	0	0	0	2	6	5	0	1	0	3	3	0	2	0	0	7	0
+5.70	0	4	5	4	0	0	0	2	0	0	6	1	0	0	24	0	11	47	1	1	0	0	0	1	0	199	0	0	0	0	0	0	1	5	12	5	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	32	1	0	0	0	1	0	3	2	5	0	0	0	0	0	2	0	1	0	0	1	0
+5.72	0	2	2	7	0	1	2	3	2	0	10	4	0	7	83	0	49	62	0	0	0	0	0	0	0	299	0	0	0	1	0	0	0	0	1	0	0	0	10	1	0	1	0	0	0	0	0	0	25	0	0	5	1	2	79	0	0	0	0	0	0	2	1	25	1	0	1	0	1	2	0	3	0	0	2	0
+5.75	0	1	5	2	1	0	0	6	0	0	3	0	0	7	37	0	45	31	0	0	0	0	0	0	0	224	0	0	0	0	0	0	0	12	4	2	3	0	6	1	0	0	0	1	0	0	0	0	1	1	0	0	0	0	68	0	0	0	0	0	0	5	1	10	1	1	0	0	0	0	0	0	0	0	2	0
+5.77	0	4	5	11	0	0	4	0	1	1	6	0	0	3	74	0	0	29	0	0	0	1	0	0	0	249	0	0	0	27	0	0	0	0	0	2	0	0	30	0	0	1	0	0	0	0	0	0	75	0	0	2	0	0	22	0	0	0	0	0	0	1	1	34	0	0	0	0	0	1	0	0	0	0	3	0
+5.80	0	0	2	11	0	3	0	0	4	2	3	1	0	0	17	0	7	0	0	2	6	1	0	0	0	142	0	0	0	0	0	0	1	9	1	0	2	0	37	0	0	0	0	0	0	0	0	0	0	12	0	2	0	0	19	0	0	0	0	0	1	0	0	5	3	0	0	0	0	0	0	0	0	0	2	0
+5.82	0	2	3	18	0	0	2	1	0	2	3	1	0	0	63	0	20	21	0	0	0	2	0	2	0	226	0	0	0	2	0	0	0	0	0	0	0	0	27	0	0	1	0	0	0	0	0	0	0	3	0	3	0	0	13	0	0	0	0	0	0	2	0	65	0	0	0	0	1	0	0	5	0	0	3	0
+5.85	0	1	0	13	0	1	0	0	4	0	5	3	0	3	27	0	36	12	0	0	0	0	0	0	0	188	0	0	0	0	0	0	1	6	0	0	1	0	18	0	0	0	0	0	0	0	0	0	21	3	0	3	0	3	25	0	0	1	0	0	0	3	1	73	0	0	0	0	0	0	0	0	0	0	1	0
+5.87	0	0	3	7	0	0	0	0	0	0	1	4	0	2	35	0	0	7	0	0	0	5	0	0	0	111	0	0	0	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	27	0	0	22	0	3	0	0	0	0	2	4	176	12	0	0	0	0	0	0	1	0	0	1	0
+5.90	0	1	5	19	0	0	0	0	5	0	0	0	0	0	37	0	0	4	1	0	0	0	0	0	0	230	0	0	0	0	0	0	0	2	2	0	1	0	22	1	0	0	0	0	0	0	0	0	6	2	0	13	0	0	23	1	0	0	0	0	1	0	0	61	3	0	0	0	1	0	0	1	0	0	4	0
+5.92	0	0	3	11	0	0	0	1	0	0	1	7	0	5	93	0	8	1	0	0	0	9	0	0	0	250	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	75	0	0	3	0	0	7	0	3	0	0	0	0	1	2	68	7	0	0	0	0	0	0	0	0	0	1	0
+5.95	0	1	0	16	2	3	0	0	1	0	3	1	0	0	28	0	14	9	1	0	0	5	0	0	0	113	0	0	0	0	0	0	0	9	1	0	1	0	62	1	1	0	0	0	0	0	0	0	20	4	0	11	0	0	39	0	0	0	0	0	0	0	0	94	2	0	1	0	0	0	0	0	0	0	0	0
+5.97	0	4	1	6	0	0	0	3	0	1	3	1	0	2	41	0	0	8	0	0	0	6	0	0	0	89	0	0	0	1	0	0	0	0	0	1	1	0	58	0	0	1	0	0	0	0	0	0	75	2	0	3	0	0	0	0	0	0	0	0	0	1	0	125	7	0	0	0	0	0	0	1	0	0	4	0
+6.00	0	0	1	15	2	3	0	0	1	0	0	7	0	0	28	0	16	15	1	0	1	3	0	0	0	63	0	0	0	0	0	0	0	5	1	1	0	0	9	0	0	0	0	0	0	0	0	0	75	0	0	31	0	0	46	0	0	0	0	0	0	2	1	86	4	0	5	0	4	0	0	2	0	0	2	0
+6.02	0	0	4	27	0	0	1	0	1	1	1	0	0	4	20	0	0	6	0	0	0	1	0	1	0	197	0	0	0	1	0	0	0	0	0	1	1	0	10	0	0	0	0	0	0	0	0	0	75	2	0	9	0	0	11	0	0	0	0	0	0	2	0	51	2	0	0	0	1	0	0	2	0	0	3	0
+6.05	1	0	1	4	0	0	0	3	0	0	0	5	0	1	58	0	14	2	0	3	1	6	0	0	0	213	0	4	0	0	0	0	1	0	1	1	3	0	2	0	0	0	0	1	0	0	0	0	75	0	0	0	0	0	18	0	0	0	0	0	0	0	0	73	2	0	2	0	0	0	0	0	0	0	0	0
+6.07	0	1	3	19	0	0	3	0	1	0	7	0	0	2	34	0	26	7	0	0	0	1	0	0	0	159	0	0	0	0	0	0	0	0	0	0	1	0	27	0	0	0	0	0	0	0	0	0	75	2	0	8	1	0	15	2	0	0	0	0	2	2	2	81	0	0	1	0	0	0	0	2	0	0	5	0
+6.10	0	1	1	3	2	0	0	0	1	0	3	9	0	1	63	0	0	0	0	0	0	8	0	0	0	246	0	0	0	0	0	0	1	0	1	0	2	0	2	1	0	0	0	0	0	0	0	0	75	1	0	0	0	1	1	0	1	0	0	0	2	0	3	37	9	0	0	0	0	0	0	1	0	0	0	0
+6.12	0	0	20	8	0	0	0	6	1	0	1	2	0	2	23	0	0	0	0	0	0	3	0	0	0	112	0	0	0	1	0	0	0	0	6	0	1	0	2	1	0	0	0	0	0	0	0	0	0	4	0	3	0	0	1	0	0	0	2	0	0	1	2	26	6	0	0	0	0	0	0	0	0	0	0	0
+6.20	3	2	34	5	1	0	0	4	4	0	1	0	0	4	2	0	1	0	0	0	1	0	0	0	0	73	0	0	0	0	0	0	0	1	5	6	0	0	0	0	0	0	0	0	0	0	0	0	0	36	0	0	0	0	1	0	0	0	4	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	0	0
+6.30	1	1	29	0	1	0	0	4	1	0	2	0	0	4	5	0	0	0	0	0	0	0	0	0	0	69	0	0	0	0	0	0	3	1	13	13	1	0	0	0	0	0	0	0	0	0	0	0	0	7	0	1	0	0	0	0	0	0	8	0	1	2	0	3	1	1	0	0	0	0	0	0	0	0	0	0
+6.40	0	1	21	2	0	0	0	9	3	0	1	0	0	1	3	0	0	1	0	0	1	0	0	0	0	54	0	0	0	0	0	0	3	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	11	0	0	0	2	0	0	0	0	19	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
