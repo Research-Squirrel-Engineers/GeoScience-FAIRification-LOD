@@ -1,6 +1,7 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix fw: <http://w3id.org/fw_ontology/> .
 @prefix geo: <http://www.opengis.net/ont/geosparql#> .
 @prefix geolod: <http://w3id.org/geo-lod/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -132,70 +133,90 @@
 
 <http://w3id.org/geo-lod/dingle/coverage/neotoma-225-neotoma-25752> a geolod:WindowCoverage ;
     rdfs:label "Barnosky 1988 (uncalibrated 14C yr BP): 1 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 1 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/neotoma-25752>,
         <http://w3id.org/geo-lod/dingle/dataset/neotoma-225> .
 
 <http://w3id.org/geo-lod/dingle/coverage/neotoma-225-neotoma-25753> a geolod:WindowCoverage ;
     rdfs:label "CAL BP: 1 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 1 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/neotoma-25753>,
         <http://w3id.org/geo-lod/dingle/dataset/neotoma-225> .
 
 <http://w3id.org/geo-lod/dingle/coverage/neotoma-225-neotoma-25754> a geolod:WindowCoverage ;
     rdfs:label "Giesecke et al. 2014 (MADCAP): 0 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 0 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/neotoma-25754>,
         <http://w3id.org/geo-lod/dingle/dataset/neotoma-225> .
 
 <http://w3id.org/geo-lod/dingle/coverage/neotoma-65226-neotoma-50121> a geolod:WindowCoverage ;
     rdfs:label "Age (Chron1): 6 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 6 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121>,
         <http://w3id.org/geo-lod/dingle/dataset/neotoma-65226> .
 
 <http://w3id.org/geo-lod/dingle/coverage/neotoma-65226-neotoma-50122> a geolod:WindowCoverage ;
     rdfs:label "Age (Chron2): 7 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 7 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122>,
         <http://w3id.org/geo-lod/dingle/dataset/neotoma-65226> .
 
 <http://w3id.org/geo-lod/dingle/coverage/sisal-v3-entity-196-sisal-bacon_age> a geolod:WindowCoverage ;
     rdfs:label "bacon_age: 4 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 4 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/sisal-bacon_age>,
         <http://w3id.org/geo-lod/dingle/dataset/sisal-v3-entity-196> .
 
 <http://w3id.org/geo-lod/dingle/coverage/sisal-v3-entity-196-sisal-bchron_age> a geolod:WindowCoverage ;
     rdfs:label "bchron_age: 3 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 3 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/sisal-bchron_age>,
         <http://w3id.org/geo-lod/dingle/dataset/sisal-v3-entity-196> .
 
 <http://w3id.org/geo-lod/dingle/coverage/sisal-v3-entity-196-sisal-copra_age> a geolod:WindowCoverage ;
     rdfs:label "copra_age: 4 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 4 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/sisal-copra_age>,
         <http://w3id.org/geo-lod/dingle/dataset/sisal-v3-entity-196> .
 
 <http://w3id.org/geo-lod/dingle/coverage/sisal-v3-entity-196-sisal-lin_interp_age> a geolod:WindowCoverage ;
     rdfs:label "lin_interp_age: 3 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 3 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/sisal-lin_interp_age>,
         <http://w3id.org/geo-lod/dingle/dataset/sisal-v3-entity-196> .
 
 <http://w3id.org/geo-lod/dingle/coverage/sisal-v3-entity-196-sisal-oxcal_age> a geolod:WindowCoverage ;
     rdfs:label "oxcal_age: 7 samples in window"@en ;
+    fw:hasType fw:FuzzinessWobbliness ;
     geolod:samplesInWindow 7 ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
     crm:P4_has_time-span <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
     crm:P67_refers_to <http://w3id.org/geo-lod/dingle/agemodel/sisal-oxcal_age>,
         <http://w3id.org/geo-lod/dingle/dataset/sisal-v3-entity-196> .
@@ -226,104 +247,6 @@
     dct:title "KLM 1 Charcoal" ;
     dct:type "charcoal" ;
     skos:note "Licence taken from the Neotoma Data Policy v.2025, section 2 (CC BY 4.0 for all data in Neotoma; EPD adds citation wording in Appendix 2). Not read from a per-dataset licence field. Checked 2026-12-16."@en .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700217-50121> a geolod:DatingAssignment ;
-    geolod:ageBP 1241.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700217> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0709> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700217-50122> a geolod:DatingAssignment ;
-    geolod:ageBP 1259.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700217> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0691> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700218-50121> a geolod:DatingAssignment ;
-    geolod:ageBP 1308.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700218> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0642> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700218-50122> a geolod:DatingAssignment ;
-    geolod:ageBP 1319.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700218> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0631> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700220-50121> a geolod:DatingAssignment ;
-    geolod:ageBP 1344.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700220> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0606> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700220-50122> a geolod:DatingAssignment ;
-    geolod:ageBP 1351.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700220> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0599> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700222-50121> a geolod:DatingAssignment ;
-    geolod:ageBP 1381.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700222> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0569> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700222-50122> a geolod:DatingAssignment ;
-    geolod:ageBP 1386.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700222> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0564> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700227-50121> a geolod:DatingAssignment ;
-    geolod:ageBP 1420.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700227> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0530> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700227-50122> a geolod:DatingAssignment ;
-    geolod:ageBP 1421.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700227> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0529> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700230-50121> a geolod:DatingAssignment ;
-    geolod:ageBP 1459.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700230> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0491> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700230-50122> a geolod:DatingAssignment ;
-    geolod:ageBP 1459.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700230> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0491> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700231-50121> a geolod:DatingAssignment ;
-    geolod:ageBP 1542.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700231> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0408> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
-
-<http://w3id.org/geo-lod/dingle/dating/65226-700231-50122> a geolod:DatingAssignment ;
-    geolod:ageBP 1538.0 ;
-    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700231> ;
-    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0412> ;
-    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
-    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
 
 <http://w3id.org/geo-lod/dingle/event/hekla-1104> a crm:E5_Event ;
     rdfs:label "Eruption of Hekla 1104"@en ;
@@ -1889,6 +1812,132 @@
     rdfs:label "Kilmore Townland (Neotoma site 36418)"@en ;
     crm:P53_has_former_or_current_location <http://w3id.org/geo-lod/dingle/place/kilmore> .
 
+<http://w3id.org/geo-lod/dingle/window/65226-700217-50121> a geolod:WindowStatement ;
+    fw:hasType fw:FuzzinessWobbliness ;
+    geolod:inWindow false ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700217> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700217-50121> ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700217-50122> a geolod:WindowStatement ;
+    fw:hasType fw:FuzzinessWobbliness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700217> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700217-50122> ;
+    crm:P2_has_type fw:FuzzinessWobbliness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700218-50121> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700218> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700218-50121> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700218-50122> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700218> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700218-50122> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700220-50121> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700220> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700220-50121> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700220-50122> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700220> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700220-50122> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700222-50121> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700222> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700222-50121> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700222-50122> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700222> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700222-50122> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700227-50121> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700227> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700227-50121> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700227-50122> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700227> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700227-50122> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700230-50121> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700230> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700230-50121> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700230-50122> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700230> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700230-50122> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700231-50121> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700231> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700231-50121> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/window/65226-700231-50122> a geolod:WindowStatement ;
+    fw:hasType fw:Vagueness ;
+    geolod:inWindow true ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700231> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ogham-window> ;
+    crm:P15_was_influenced_by <http://w3id.org/geo-lod/dingle/dating/65226-700231-50122> ;
+    crm:P2_has_type fw:Vagueness ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
 <http://w3id.org/geo-lod/dingle/agemodel/neotoma-25752> a geolod:AgeModel ;
     rdfs:label "Barnosky 1988 (uncalibrated 14C yr BP)"@en ;
     dct:identifier "Neotoma chronology 25752" .
@@ -1915,6 +1964,104 @@
 
 <http://w3id.org/geo-lod/dingle/agemodel/sisal-oxcal_age> a geolod:AgeModel ;
     rdfs:label "oxcal_age"@en .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700217-50121> a geolod:DatingAssignment ;
+    geolod:ageBP 1241.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700217> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0709> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700217-50122> a geolod:DatingAssignment ;
+    geolod:ageBP 1259.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700217> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0691> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700218-50121> a geolod:DatingAssignment ;
+    geolod:ageBP 1308.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700218> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0642> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700218-50122> a geolod:DatingAssignment ;
+    geolod:ageBP 1319.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700218> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0631> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700220-50121> a geolod:DatingAssignment ;
+    geolod:ageBP 1344.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700220> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0606> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700220-50122> a geolod:DatingAssignment ;
+    geolod:ageBP 1351.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700220> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0599> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700222-50121> a geolod:DatingAssignment ;
+    geolod:ageBP 1381.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700222> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0569> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700222-50122> a geolod:DatingAssignment ;
+    geolod:ageBP 1386.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700222> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0564> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700227-50121> a geolod:DatingAssignment ;
+    geolod:ageBP 1420.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700227> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0530> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700227-50122> a geolod:DatingAssignment ;
+    geolod:ageBP 1421.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700227> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0529> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700230-50121> a geolod:DatingAssignment ;
+    geolod:ageBP 1459.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700230> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0491> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700230-50122> a geolod:DatingAssignment ;
+    geolod:ageBP 1459.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700230> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0491> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700231-50121> a geolod:DatingAssignment ;
+    geolod:ageBP 1542.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700231> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0408> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> .
+
+<http://w3id.org/geo-lod/dingle/dating/65226-700231-50122> a geolod:DatingAssignment ;
+    geolod:ageBP 1538.0 ;
+    crm:P140_assigned_attribute_to <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700231> ;
+    crm:P141_assigned <http://w3id.org/geo-lod/dingle/time/ad-0412> ;
+    crm:P177_assigned_property_of_type crm:P4_has_time-span ;
+    crm:P33_used_specific_technique <http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> .
 
 <http://w3id.org/geo-lod/dingle/geometry/ballin> a geo:Geometry ;
     geo:asWKT "POINT(-10.308333 52.2)"^^geo:wktLiteral .
@@ -4137,6 +4284,37 @@
     rdfs:label "Location of Crag Cave (SISAL site 98)"@en ;
     geo:hasGeometry <http://w3id.org/geo-lod/dingle/geometry/crag-cave> .
 
+<http://w3id.org/geo-lod/dingle/time/ad-0491> a crm:E52_Time-Span ;
+    crm:P82a_begin_of_the_begin "0491"^^xsd:gYear ;
+    crm:P82b_end_of_the_end "0491"^^xsd:gYear .
+
+<http://w3id.org/geo-lod/dingle/type/local-proxy-for> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "local proxy for"@en .
+
+<http://w3id.org/geo-lod/dingle/dataset/tephrabase-1292> a crm:E73_Information_Object,
+        dcat:Dataset ;
+    dct:identifier <https://www.tephrabase.org/cgi-bin/tbase_euro_teph1.pl?site=1292> ;
+    dct:license <https://www.tephrabase.org/terms.html> ;
+    dct:spatial <http://w3id.org/geo-lod/dingle/place/ballygisheen> ;
+    dct:title "Tephrabase: tephra layers at Ballygisheen Bog" ;
+    dct:type "tephra" ;
+    skos:note "Not a Creative Commons licence: Tephrabase terms of use (checked 2026-12-16): (c) School of GeoSciences, University of Edinburgh; free for academic or research use, citation of Tephrabase and the original sources required, no commercial use without permission; redistribution not addressed."@en .
+
+geolod:ProxyAssertion a owl:Class ;
+    rdfs:label "Proxy assertion"@en ;
+    rdfs:subClassOf crm:E13_Attribute_Assignment ;
+    skos:definition "An interpretive claim that a dataset serves as a local or regional proxy for a place."@en .
+
+<http://w3id.org/geo-lod/dingle/dataset/neotoma-225> a crm:E73_Information_Object,
+        dcat:Dataset ;
+    dct:identifier <https://doi.org/10.1594/PANGAEA.738988> ;
+    dct:license <https://creativecommons.org/licenses/by-nc/3.0/> ;
+    dct:spatial <http://w3id.org/geo-lod/dingle/place/ballin> ;
+    dct:title "Pollen profile BALLIN, Ballinloghig Lake, Ireland" ;
+    dct:type "pollen" ;
+    skos:note "Licence of the PANGAEA record 10.1594/PANGAEA.738988 (CC-BY-NC-3.0), checked 2026-12-16. The same pollen profile in Neotoma (dataset 225) falls under the Neotoma Data Policy (CC BY 4.0); the more restrictive PANGAEA licence is recorded here."@en .
+
 <http://w3id.org/geo-lod/dingle/sample/neotoma-65226-700217> a crm:E18_Physical_Thing ;
     rdfs:label "KLM 1 pollen sample, depth 112 cm"@en ;
     dct:isPartOf <http://w3id.org/geo-lod/dingle/dataset/neotoma-65226> ;
@@ -4172,37 +4350,6 @@
     dct:isPartOf <http://w3id.org/geo-lod/dingle/dataset/neotoma-65226> ;
     geolod:depthCm 128.0 .
 
-<http://w3id.org/geo-lod/dingle/time/ad-0491> a crm:E52_Time-Span ;
-    crm:P82a_begin_of_the_begin "0491"^^xsd:gYear ;
-    crm:P82b_end_of_the_end "0491"^^xsd:gYear .
-
-<http://w3id.org/geo-lod/dingle/type/local-proxy-for> a crm:E55_Type,
-        skos:Concept ;
-    skos:prefLabel "local proxy for"@en .
-
-<http://w3id.org/geo-lod/dingle/dataset/tephrabase-1292> a crm:E73_Information_Object,
-        dcat:Dataset ;
-    dct:identifier <https://www.tephrabase.org/cgi-bin/tbase_euro_teph1.pl?site=1292> ;
-    dct:license <https://www.tephrabase.org/terms.html> ;
-    dct:spatial <http://w3id.org/geo-lod/dingle/place/ballygisheen> ;
-    dct:title "Tephrabase: tephra layers at Ballygisheen Bog" ;
-    dct:type "tephra" ;
-    skos:note "Not a Creative Commons licence: Tephrabase terms of use (checked 2026-12-16): (c) School of GeoSciences, University of Edinburgh; free for academic or research use, citation of Tephrabase and the original sources required, no commercial use without permission; redistribution not addressed."@en .
-
-geolod:ProxyAssertion a owl:Class ;
-    rdfs:label "Proxy assertion"@en ;
-    rdfs:subClassOf crm:E13_Attribute_Assignment ;
-    skos:definition "An interpretive claim that a dataset serves as a local or regional proxy for a place."@en .
-
-<http://w3id.org/geo-lod/dingle/dataset/neotoma-225> a crm:E73_Information_Object,
-        dcat:Dataset ;
-    dct:identifier <https://doi.org/10.1594/PANGAEA.738988> ;
-    dct:license <https://creativecommons.org/licenses/by-nc/3.0/> ;
-    dct:spatial <http://w3id.org/geo-lod/dingle/place/ballin> ;
-    dct:title "Pollen profile BALLIN, Ballinloghig Lake, Ireland" ;
-    dct:type "pollen" ;
-    skos:note "Licence of the PANGAEA record 10.1594/PANGAEA.738988 (CC-BY-NC-3.0), checked 2026-12-16. The same pollen profile in Neotoma (dataset 225) falls under the Neotoma Data Policy (CC BY 4.0); the more restrictive PANGAEA licence is recorded here."@en .
-
 geolod:RadiocarbonDate a owl:Class ;
     rdfs:label "Radiocarbon date"@en ;
     rdfs:subClassOf crm:E13_Attribute_Assignment ;
@@ -4231,14 +4378,6 @@ geolod:RadiocarbonDate a owl:Class ;
     crm:P89_falls_within <http://w3id.org/geo-lod/dingle/place/corkaguiny> ;
     geo:hasGeometry <http://w3id.org/geo-lod/dingle/geometry/kilmore> .
 
-<http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> a geolod:AgeModel ;
-    rdfs:label "Age (Chron1)"@en ;
-    dct:identifier "Neotoma chronology 50121" .
-
-<http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> a geolod:AgeModel ;
-    rdfs:label "Age (Chron2)"@en ;
-    dct:identifier "Neotoma chronology 50122" .
-
 geolod:AgeModel a owl:Class ;
     rdfs:label "Age model"@en ;
     rdfs:subClassOf crm:E29_Design_or_Procedure ;
@@ -4258,16 +4397,37 @@ geolod:WindowCoverage a owl:Class ;
     dct:type "pollen" ;
     skos:note "Licence taken from the Neotoma Data Policy v.2025, section 2 (CC BY 4.0 for all data in Neotoma; EPD adds citation wording in Appendix 2). Not read from a per-dataset licence field. Checked 2026-12-16."@en .
 
+geolod:DatingAssignment a owl:Class ;
+    rdfs:label "Dating assignment"@en ;
+    rdfs:subClassOf crm:E13_Attribute_Assignment ;
+    skos:definition "The assignment of one age to one sample under one age model."@en .
+
+geolod:WindowStatement a owl:Class ;
+    rdfs:label "Window statement"@en ;
+    rdfs:subClassOf crm:E13_Attribute_Assignment ;
+    skos:definition "The statement that one sample lies inside or outside a time window under one age model; it carries a fwO doubt type."@en .
+
+<http://w3id.org/geo-lod/dingle/agemodel/neotoma-50121> a geolod:AgeModel ;
+    rdfs:label "Age (Chron1)"@en ;
+    dct:identifier "Neotoma chronology 50121" .
+
+<http://w3id.org/geo-lod/dingle/agemodel/neotoma-50122> a geolod:AgeModel ;
+    rdfs:label "Age (Chron2)"@en ;
+    dct:identifier "Neotoma chronology 50122" .
+
+fw:FuzzinessWobbliness a fw:FW_Type,
+        crm:E55_Type ;
+    rdfs:label "fuzziness/wobbliness"@en .
+
+fw:Vagueness a fw:FW_Type,
+        crm:E55_Type ;
+    rdfs:label "vagueness"@en .
+
 <http://w3id.org/geo-lod/dingle/time/ogham-window> a crm:E52_Time-Span ;
     rdfs:label "Working window AD 400-700 (5th-7th c.), coarse"@en ;
     crm:P82a_begin_of_the_begin "0400"^^xsd:gYear ;
     crm:P82b_end_of_the_end "0700"^^xsd:gYear ;
     rdfs:comment "Author's working window, to be replaced by epigraphic dating."@en .
-
-geolod:DatingAssignment a owl:Class ;
-    rdfs:label "Dating assignment"@en ;
-    rdfs:subClassOf crm:E13_Attribute_Assignment ;
-    skos:definition "The assignment of one age to one sample under one age model."@en .
 
 <http://w3id.org/geo-lod/dingle/place/corkaguiny> a crm:E53_Place ;
     rdfs:label "Corkaguiny (barony, Dingle Peninsula)"@en ;

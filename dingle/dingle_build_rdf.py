@@ -31,6 +31,7 @@ SH = Namespace("http://www.w3.org/ns/shacl#")
 WD = Namespace("http://www.wikidata.org/entity/")
 GL = Namespace("http://w3id.org/geo-lod/")
 DGL = Namespace("http://w3id.org/geo-lod/dingle/")
+FW = Namespace("http://w3id.org/fw_ontology/")
 
 WIN_FROM, WIN_TO = 1550, 1250            # BP, AD 400-700 (Arbeitsfenster, grob)
 DINGLE_TOWN = (52.143, -10.2768)          # Wikidata Q932302
@@ -113,7 +114,7 @@ def add_point_place(g, iri, label, coord):
 def build(indir, rings):
     g = Graph()
     for p, ns in (("crm", CRM), ("geo", GEO), ("dcat", DCAT), ("dct", DCT), ("prov", PROV), ("skos", SKOS),
-                  ("owl", OWL), ("wd", WD), ("geolod", GL), ("dgl", DGL)):
+                  ("owl", OWL), ("wd", WD), ("geolod", GL), ("dgl", DGL), ("fw", FW)):
         g.bind(p, ns)
 
     # ---- kleine Ontologie: eigene Klassen haengen an CRM-Ankern ----
@@ -122,6 +123,8 @@ def build(indir, rings):
          "A procedure that assigns ages to depths of a sediment or speleothem record."),
         (GL.WindowCoverage, CRM.E73_Information_Object, "Window coverage",
          "A statement of how many samples of a dataset fall into a time window under one age model."),
+        (GL.WindowStatement, CRM.E13_Attribute_Assignment, "Window statement",
+         "The statement that one sample lies inside or outside a time window under one age model; it carries a fwO doubt type."),
         (GL.ProxyAssertion, CRM.E13_Attribute_Assignment, "Proxy assertion",
          "An interpretive claim that a dataset serves as a local or regional proxy for a place."),
         (GL.DatingAssignment, CRM.E13_Attribute_Assignment, "Dating assignment",
@@ -133,6 +136,11 @@ def build(indir, rings):
         g.add((cls, RDFS.subClassOf, parent))
         g.add((cls, RDFS.label, Literal(label, lang="en")))
         g.add((cls, SKOS.definition, Literal(defn, lang="en")))
+    # fwO doubt types (individuals of fw:FW_Type): the window is vague, an age may be uncertain, both together are FW
+    for t, lab in (("Vagueness", "vagueness"), ("FuzzinessWobbliness", "fuzziness/wobbliness")):
+        g.add((FW[t], RDF.type, FW.FW_Type))
+        g.add((FW[t], RDF.type, CRM.E55_Type))
+        g.add((FW[t], RDFS.label, Literal(lab, lang="en")))
     for t, lab in (("local-proxy-for", "local proxy for"), ("regional-proxy-for", "regional proxy for"),
                    ("regional-time-anchor-for", "regional time anchor for")):
         g.add((DGL["type/" + t], RDF.type, CRM.E55_Type))
@@ -235,6 +243,8 @@ def build(indir, rings):
             g.add((d, SKOS.note, Literal(lic[1], lang="en")))
 
     # ---- Fensterabdeckung ----
+    cov_nodes = {}
+
     def cov(ds, model_iri, label, n, lo=None, hi=None):
         c = DGL[f"coverage/{ds}-{model_iri.rsplit('/', 1)[-1]}"]
         g.add((c, RDF.type, GL.WindowCoverage))
@@ -243,6 +253,7 @@ def build(indir, rings):
         g.add((c, CRM.P67_refers_to, model_iri))
         g.add((c, CRM["P4_has_time-span"], win))
         g.add((c, GL.samplesInWindow, Literal(int(n), datatype=XSD.integer)))
+        cov_nodes.setdefault(ds, []).append((c, int(n)))
 
     for mid, lab, n in BALLIN_COVERAGE:
         cov("neotoma-225", DGL["agemodel/neotoma-" + mid], lab, n)
@@ -272,10 +283,38 @@ def build(indir, rings):
             g.add((a, CRM.P33_used_specific_technique, DGL["agemodel/neotoma-" + r["chronology"]]))
             g.add((a, GL.ageBP, Literal(str(float(r["age"])), datatype=XSD.decimal)))
             per_model.setdefault(r["chronology"], set()).add(r["sample"])
+    # window statements: one per sample and age model; FW where the age models disagree, vagueness (window edge) where they agree
+    by_sample = {}
+    for r in rows:
+        if r["sample"] in in_win:
+            by_sample.setdefault(r["sample"], {})[r["chronology"]] = WIN_TO <= float(r["age"]) <= WIN_FROM
+    n_ws = n_flip = 0
+    for smp, st in by_sample.items():
+        flips = len(set(st.values())) > 1
+        n_flip += flips
+        for chron, inside in st.items():
+            w = DGL[f"window/65226-{smp}-{chron}"]
+            g.add((w, RDF.type, GL.WindowStatement))
+            g.add((w, CRM.P140_assigned_attribute_to, DGL["sample/neotoma-65226-" + smp]))
+            g.add((w, CRM.P141_assigned, win))
+            g.add((w, CRM.P33_used_specific_technique, DGL["agemodel/neotoma-" + chron]))
+            g.add((w, CRM.P15_was_influenced_by, DGL[f"dating/65226-{smp}-{chron}"]))
+            g.add((w, GL.inWindow, Literal(bool(inside), datatype=XSD.boolean)))
+            t = FW.FuzzinessWobbliness if flips else FW.Vagueness
+            g.add((w, CRM.P2_has_type, t))
+            g.add((w, FW.hasType, t))
+            n_ws += 1
+    print(f"  Kilmore Fensteraussagen: {n_ws}, Proben, die die Seite wechseln: {n_flip}")
     for mid, smp in per_model.items():
         cov("neotoma-65226", DGL["agemodel/neotoma-" + mid], AGE_MODELS.get(mid, mid),
             sum(1 for r in rows if r["chronology"] == mid and WIN_TO <= float(r["age"]) <= WIN_FROM))
     print(f"  Kilmore: {len(in_win)} Proben mit Alter im Fenster in mindestens einem Modell")
+    for ds, items in cov_nodes.items():
+        differs = len({n for _, n in items}) > 1
+        for c, _ in items:
+            t = FW.FuzzinessWobbliness if differs else FW.Vagueness
+            g.add((c, CRM.P2_has_type, t))
+            g.add((c, FW.hasType, t))
 
     # ---- 14C-Datierungen von Kilmore (Neotoma geochronologic 65222), unkalibriert ----
     c14 = [r for r in readcsv(indir / "kilmore_14c.csv") if r.get("labnumber")]
@@ -436,7 +475,29 @@ dgl:RadiocarbonDateShape a sh:NodeShape ; sh:targetClass geolod:RadiocarbonDate 
 
 dgl:WindowCoverageShape a sh:NodeShape ; sh:targetClass geolod:WindowCoverage ;
   sh:property [ sh:path geolod:samplesInWindow ; sh:minCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
-  sh:property [ sh:path crm:P67_refers_to ; sh:minCount 2 ] .
+  sh:property [ sh:path crm:P67_refers_to ; sh:minCount 2 ] ;
+  sh:property [ sh:path crm:P2_has_type ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:in ( <http://w3id.org/fw_ontology/Vagueness> <http://w3id.org/fw_ontology/Uncertainty> <http://w3id.org/fw_ontology/FuzzinessWobbliness> ) ;
+                sh:message "A window coverage needs exactly one doubt type (vagueness, uncertainty or fuzziness/wobbliness)." ] .
+
+dgl:WindowStatementShape a sh:NodeShape ; sh:targetClass geolod:WindowStatement ;
+  sh:property [ sh:path crm:P140_assigned_attribute_to ; sh:minCount 1 ; sh:maxCount 1 ; sh:class crm:E18_Physical_Thing ] ;
+  sh:property [ sh:path crm:P141_assigned ; sh:minCount 1 ; sh:maxCount 1 ; sh:class crm:E52_Time-Span ] ;
+  sh:property [ sh:path crm:P33_used_specific_technique ; sh:minCount 1 ; sh:maxCount 1 ; sh:class geolod:AgeModel ;
+                sh:message "A window statement must name its age model." ] ;
+  sh:property [ sh:path crm:P15_was_influenced_by ; sh:minCount 1 ; sh:class geolod:DatingAssignment ;
+                sh:message "A window statement must name the dating it rests on." ] ;
+  sh:property [ sh:path geolod:inWindow ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+  sh:property [ sh:path crm:P2_has_type ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:in ( <http://w3id.org/fw_ontology/Vagueness> <http://w3id.org/fw_ontology/Uncertainty> <http://w3id.org/fw_ontology/FuzzinessWobbliness> ) ;
+                sh:message "A window statement needs exactly one doubt type." ] .
+
+dgl:WindowTypeConsistencyShape a sh:NodeShape ; sh:targetClass geolod:WindowStatement ;
+  sh:sparql [ a sh:SPARQLConstraint ; sh:prefixes dgl:shapes ;
+    sh:message "Statement typed as vagueness, but another age model puts the same sample on the other side of the window (should be fuzziness/wobbliness)." ;
+    sh:select \"\"\"SELECT $this WHERE {
+      $this crm:P140_assigned_attribute_to ?s ; <http://w3id.org/geo-lod/inWindow> ?a ; crm:P2_has_type <http://w3id.org/fw_ontology/Vagueness> .
+      ?o crm:P140_assigned_attribute_to ?s ; <http://w3id.org/geo-lod/inWindow> ?b . FILTER(?a != ?b) }\"\"\" ] .
 """
 
 QUERIES = {
@@ -487,6 +548,29 @@ SELECT ?ev ?year ?dist ?inHub WHERE {
   OPTIONAL { ?pl crm:P89_falls_within ?h . FILTER(?h = <http://w3id.org/geo-lod/dingle/place/corkaguiny>) }
   BIND(BOUND(?h) AS ?inHub) }
 ORDER BY ?year""",
+    "Q7 Fensteraussagen nach Zweifel-Typ und Altersmodell": """PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geolod: <http://w3id.org/geo-lod/>
+SELECT ?type ?model ?inside (COUNT(?w) AS ?n) WHERE {
+  ?w a geolod:WindowStatement ; crm:P2_has_type ?t ; crm:P33_used_specific_technique ?m ; geolod:inWindow ?inside .
+  ?t rdfs:label ?type . ?m rdfs:label ?model . }
+GROUP BY ?type ?model ?inside ORDER BY ?type ?model ?inside""",
+    "Q8 Proben, die je nach Altersmodell die Seite des Fensters wechseln": """PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geolod: <http://w3id.org/geo-lod/>
+SELECT DISTINCT ?label ?depth WHERE {
+  ?w1 a geolod:WindowStatement ; crm:P140_assigned_attribute_to ?s ; geolod:inWindow true .
+  ?w2 a geolod:WindowStatement ; crm:P140_assigned_attribute_to ?s ; geolod:inWindow false .
+  ?s rdfs:label ?label ; geolod:depthCm ?depth . }
+ORDER BY ?depth""",
+    "Q9 Samples in Fenster je Datensatz und Altersmodell mit Zweifel-Typ": """PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geolod: <http://w3id.org/geo-lod/>
+SELECT ?title ?type (MIN(?n) AS ?lo) (MAX(?n) AS ?hi) WHERE {
+  ?c a geolod:WindowCoverage ; crm:P67_refers_to ?ds ; crm:P2_has_type ?t ; geolod:samplesInWindow ?n .
+  ?ds dct:title ?title . ?t rdfs:label ?type . }
+GROUP BY ?title ?type ORDER BY ?title""",
     "Q6 Kalibrierte 14C-Spannen und Ueberlappung mit dem Ogham-Fenster": """PREFIX geolod: <http://w3id.org/geo-lod/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>

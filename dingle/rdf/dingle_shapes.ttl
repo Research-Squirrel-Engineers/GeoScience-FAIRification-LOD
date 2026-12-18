@@ -65,4 +65,26 @@ dgl:RadiocarbonDateShape a sh:NodeShape ; sh:targetClass geolod:RadiocarbonDate 
 
 dgl:WindowCoverageShape a sh:NodeShape ; sh:targetClass geolod:WindowCoverage ;
   sh:property [ sh:path geolod:samplesInWindow ; sh:minCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
-  sh:property [ sh:path crm:P67_refers_to ; sh:minCount 2 ] .
+  sh:property [ sh:path crm:P67_refers_to ; sh:minCount 2 ] ;
+  sh:property [ sh:path crm:P2_has_type ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:in ( <http://w3id.org/fw_ontology/Vagueness> <http://w3id.org/fw_ontology/Uncertainty> <http://w3id.org/fw_ontology/FuzzinessWobbliness> ) ;
+                sh:message "A window coverage needs exactly one doubt type (vagueness, uncertainty or fuzziness/wobbliness)." ] .
+
+dgl:WindowStatementShape a sh:NodeShape ; sh:targetClass geolod:WindowStatement ;
+  sh:property [ sh:path crm:P140_assigned_attribute_to ; sh:minCount 1 ; sh:maxCount 1 ; sh:class crm:E18_Physical_Thing ] ;
+  sh:property [ sh:path crm:P141_assigned ; sh:minCount 1 ; sh:maxCount 1 ; sh:class crm:E52_Time-Span ] ;
+  sh:property [ sh:path crm:P33_used_specific_technique ; sh:minCount 1 ; sh:maxCount 1 ; sh:class geolod:AgeModel ;
+                sh:message "A window statement must name its age model." ] ;
+  sh:property [ sh:path crm:P15_was_influenced_by ; sh:minCount 1 ; sh:class geolod:DatingAssignment ;
+                sh:message "A window statement must name the dating it rests on." ] ;
+  sh:property [ sh:path geolod:inWindow ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+  sh:property [ sh:path crm:P2_has_type ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:in ( <http://w3id.org/fw_ontology/Vagueness> <http://w3id.org/fw_ontology/Uncertainty> <http://w3id.org/fw_ontology/FuzzinessWobbliness> ) ;
+                sh:message "A window statement needs exactly one doubt type." ] .
+
+dgl:WindowTypeConsistencyShape a sh:NodeShape ; sh:targetClass geolod:WindowStatement ;
+  sh:sparql [ a sh:SPARQLConstraint ; sh:prefixes dgl:shapes ;
+    sh:message "Statement typed as vagueness, but another age model puts the same sample on the other side of the window (should be fuzziness/wobbliness)." ;
+    sh:select """SELECT $this WHERE {
+      $this crm:P140_assigned_attribute_to ?s ; <http://w3id.org/geo-lod/inWindow> ?a ; crm:P2_has_type <http://w3id.org/fw_ontology/Vagueness> .
+      ?o crm:P140_assigned_attribute_to ?s ; <http://w3id.org/geo-lod/inWindow> ?b . FILTER(?a != ?b) }""" ] .

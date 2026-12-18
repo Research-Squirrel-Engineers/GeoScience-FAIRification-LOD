@@ -55,6 +55,35 @@ SELECT ?ev ?year ?dist ?inHub WHERE {
   BIND(BOUND(?h) AS ?inHub) }
 ORDER BY ?year
 
+# Q7 Fensteraussagen nach Zweifel-Typ und Altersmodell
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geolod: <http://w3id.org/geo-lod/>
+SELECT ?type ?model ?inside (COUNT(?w) AS ?n) WHERE {
+  ?w a geolod:WindowStatement ; crm:P2_has_type ?t ; crm:P33_used_specific_technique ?m ; geolod:inWindow ?inside .
+  ?t rdfs:label ?type . ?m rdfs:label ?model . }
+GROUP BY ?type ?model ?inside ORDER BY ?type ?model ?inside
+
+# Q8 Proben, die je nach Altersmodell die Seite des Fensters wechseln
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geolod: <http://w3id.org/geo-lod/>
+SELECT DISTINCT ?label ?depth WHERE {
+  ?w1 a geolod:WindowStatement ; crm:P140_assigned_attribute_to ?s ; geolod:inWindow true .
+  ?w2 a geolod:WindowStatement ; crm:P140_assigned_attribute_to ?s ; geolod:inWindow false .
+  ?s rdfs:label ?label ; geolod:depthCm ?depth . }
+ORDER BY ?depth
+
+# Q9 Samples in Fenster je Datensatz und Altersmodell mit Zweifel-Typ
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geolod: <http://w3id.org/geo-lod/>
+SELECT ?title ?type (MIN(?n) AS ?lo) (MAX(?n) AS ?hi) WHERE {
+  ?c a geolod:WindowCoverage ; crm:P67_refers_to ?ds ; crm:P2_has_type ?t ; geolod:samplesInWindow ?n .
+  ?ds dct:title ?title . ?t rdfs:label ?type . }
+GROUP BY ?title ?type ORDER BY ?title
+
 # Q6 Kalibrierte 14C-Spannen und Ueberlappung mit dem Ogham-Fenster
 PREFIX geolod: <http://w3id.org/geo-lod/>
 PREFIX dct: <http://purl.org/dc/terms/>
